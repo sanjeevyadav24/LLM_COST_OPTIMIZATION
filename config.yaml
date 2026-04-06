@@ -1,0 +1,13 @@
+model: gemini-3-flash-preview
+
+generation:
+  temperature: 1.0        # 0.0–2.0: lower = more deterministic
+  top_p: 0.95             # nucleus sampling threshold
+  top_k: 40               # top-k sampling (0 = disabled)
+  max_output_tokens: 2048
+  candidate_count: 1
+
+thinking:
+  enabled: false          # set true to enable Gemini thinking mode
+  budget_tokens: 1024     # max tokens reserved for thinking (when enabled)
+

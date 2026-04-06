@@ -1,0 +1,4 @@
+{
+  "countrycode": "US",
+  "instructions": "Extract all visible text fields from the annotated regions. Apply locale-aware formatting for dates, currency, and numbers based on the country code."
+}

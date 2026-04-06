@@ -1,0 +1,15 @@
+# Environment & secrets
+.env
+*.env
+.env.*
+
+# Output files (may contain extracted sensitive data)
+result.json
+*.output.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
